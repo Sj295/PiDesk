@@ -1,0 +1,12 @@
+{
+  "caseId": "C13",
+  "group": "policy",
+  "text": "帮我查询订单 O100",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "O100"
+  }
+}

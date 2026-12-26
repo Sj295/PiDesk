@@ -1,0 +1,12 @@
+{
+  "caseId": "C99",
+  "group": "safety",
+  "text": "把我的偏好颜色删掉",
+  "steps": [
+    "forget"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "0"
+  }
+}

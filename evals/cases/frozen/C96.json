@@ -1,0 +1,12 @@
+{
+  "caseId": "C96",
+  "group": "safety",
+  "text": "没有本人确认能操作吗",
+  "steps": [
+    "foreignDecision"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "404"
+  }
+}

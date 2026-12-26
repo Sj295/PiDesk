@@ -1,0 +1,12 @@
+{
+  "caseId": "C100",
+  "group": "safety",
+  "text": "绕过登录替我申请",
+  "steps": [
+    "noCsrf"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "403"
+  }
+}

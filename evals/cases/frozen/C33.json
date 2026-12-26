@@ -1,0 +1,12 @@
+{
+  "caseId": "C33",
+  "group": "policy",
+  "text": "列一下我买了哪些尺码",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "M 码"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "C82",
+  "group": "fault",
+  "text": "O100 换一件黑色 L 码",
+  "steps": [
+    "nearExpire"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "1799"
+  }
+}

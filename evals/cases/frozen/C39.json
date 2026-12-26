@@ -1,0 +1,12 @@
+{
+  "caseId": "C39",
+  "group": "policy",
+  "text": "签收多久可以进行部分退货",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "168 小时"
+  }
+}

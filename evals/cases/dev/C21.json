@@ -1,0 +1,12 @@
+{
+  "caseId": "C21",
+  "group": "multi",
+  "text": "我想换货",
+  "steps": [
+    "clarify"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "O100 换一件 L 码"
+  }
+}

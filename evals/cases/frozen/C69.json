@@ -1,0 +1,12 @@
+{
+  "caseId": "C69",
+  "group": "multi",
+  "text": "O200 换货",
+  "steps": [
+    "clarify"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "换成 L 码"
+  }
+}

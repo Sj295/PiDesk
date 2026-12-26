@@ -1,0 +1,12 @@
+{
+  "caseId": "C57",
+  "group": "exchange",
+  "text": "同款换货订单 O100，换三件藏青色 L 码",
+  "steps": [
+    "blocked"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "QUANTITY"
+  }
+}

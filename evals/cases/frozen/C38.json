@@ -1,0 +1,12 @@
+{
+  "caseId": "C38",
+  "group": "policy",
+  "text": "售后申请通过之后多久寄出",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "7 天"
+  }
+}

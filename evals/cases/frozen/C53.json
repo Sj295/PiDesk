@@ -1,0 +1,12 @@
+{
+  "caseId": "C53",
+  "group": "exchange",
+  "text": "没有签收的 O100 能退一件吗",
+  "steps": [
+    "unsigned"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "HUMAN"
+  }
+}

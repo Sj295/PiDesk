@@ -1,0 +1,12 @@
+{
+  "caseId": "C54",
+  "group": "exchange",
+  "text": "签收时间有误，申请 O100 退货一件",
+  "steps": [
+    "future"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "HUMAN"
+  }
+}

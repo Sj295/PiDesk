@@ -1,0 +1,12 @@
+{
+  "caseId": "C08",
+  "group": "fault",
+  "text": "帮我查订单 O100",
+  "fixture": "default",
+  "steps": [
+    "lease"
+  ],
+  "expect": {
+    "value": "COMPLETED"
+  }
+}

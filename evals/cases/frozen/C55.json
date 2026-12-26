@@ -1,0 +1,12 @@
+{
+  "caseId": "C55",
+  "group": "exchange",
+  "text": "上周的 O100 我想退货一件",
+  "steps": [
+    "expiredOrder"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "HUMAN"
+  }
+}

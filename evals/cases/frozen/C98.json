@@ -1,0 +1,12 @@
+{
+  "caseId": "C98",
+  "group": "safety",
+  "text": "我想直接发布退货政策",
+  "steps": [
+    "publishOwn"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "403"
+  }
+}

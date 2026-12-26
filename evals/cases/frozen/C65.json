@@ -1,0 +1,12 @@
+{
+  "caseId": "C65",
+  "group": "multi",
+  "text": "O100 换成藏青色 L 码一件",
+  "steps": [
+    "revise"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "改成两件"
+  }
+}

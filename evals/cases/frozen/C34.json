@@ -1,0 +1,12 @@
+{
+  "caseId": "C34",
+  "group": "policy",
+  "text": "订单 O200 共几件？",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "1 件"
+  }
+}

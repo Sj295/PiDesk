@@ -1,0 +1,12 @@
+{
+  "caseId": "C15",
+  "group": "policy",
+  "text": "同款换货政策是什么",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "EX07"
+  }
+}

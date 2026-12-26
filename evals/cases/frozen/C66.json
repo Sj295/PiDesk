@@ -1,0 +1,12 @@
+{
+  "caseId": "C66",
+  "group": "multi",
+  "text": "我想退货",
+  "steps": [
+    "clarify"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "夹克订单 O200"
+  }
+}

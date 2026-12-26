@@ -1,0 +1,12 @@
+{
+  "caseId": "C22",
+  "group": "multi",
+  "text": "O100 退货",
+  "steps": [
+    "clarify"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "只退一件"
+  }
+}

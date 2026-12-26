@@ -1,0 +1,44 @@
+{
+  "proposal": {
+    "id": "A1",
+    "revision": 1,
+    "action": "EXCHANGE",
+    "lineId": "L1",
+    "quantity": 1,
+    "originalSku": "B-M",
+    "targetSku": "B-L",
+    "amountFen": 12900,
+    "policyVersion": 3,
+    "clauseId": "EX07",
+    "expiresAt": "2026-12-26T02:30:00Z",
+    "reviewRequired": false,
+    "status": "WAIT_CONFIRM"
+  },
+  "invalidated": {
+    "runId": "R42",
+    "proposalId": "A1",
+    "reason": "OUT_OF_STOCK"
+  },
+  "revised": {
+    "id": "A2",
+    "revision": 2,
+    "action": "EXCHANGE",
+    "lineId": "L1",
+    "quantity": 1,
+    "originalSku": "B-M",
+    "targetSku": "N-L",
+    "amountFen": 12900,
+    "policyVersion": 3,
+    "clauseId": "EX07",
+    "expiresAt": "2026-12-26T02:30:00Z",
+    "reviewRequired": false,
+    "status": "WAIT_CONFIRM"
+  },
+  "receipt": {
+    "runId": "R42",
+    "state": "COMPLETED",
+    "outcome": "ACCEPTED",
+    "ticketId": "T900",
+    "lastSeq": 18
+  }
+}

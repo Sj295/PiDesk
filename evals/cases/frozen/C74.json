@@ -1,0 +1,12 @@
+{
+  "caseId": "C74",
+  "group": "human",
+  "text": "退货需要合并两个店铺",
+  "steps": [
+    "staffProposal"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "RETURN"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "C45",
+  "group": "exchange",
+  "text": "O100 换一件藏青色 M 码",
+  "steps": [
+    "ship"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "N-M"
+  }
+}

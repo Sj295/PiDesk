@@ -1,0 +1,12 @@
+{
+  "caseId": "C04",
+  "group": "fault",
+  "text": "把 O100 的黑色 T 恤换一件 L 码",
+  "fixture": "default",
+  "steps": [
+    "race"
+  ],
+  "expect": {
+    "value": "REPLAN"
+  }
+}

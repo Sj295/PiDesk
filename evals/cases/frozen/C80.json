@@ -1,0 +1,12 @@
+{
+  "caseId": "C80",
+  "group": "human",
+  "text": "已付金额 O200 退货",
+  "steps": [
+    "newReview"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "退货数量还是一件"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "C64",
+  "group": "multi",
+  "text": "O100 换一件 L 码",
+  "steps": [
+    "revise"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "改退一件，不换了"
+  }
+}

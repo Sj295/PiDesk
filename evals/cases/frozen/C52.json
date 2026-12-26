@@ -1,0 +1,12 @@
+{
+  "caseId": "C52",
+  "group": "exchange",
+  "text": "不要夹克了，O200 换成 L 码",
+  "steps": [
+    "draftOnly"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "J-L"
+  }
+}

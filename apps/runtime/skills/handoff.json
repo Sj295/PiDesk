@@ -1,0 +1,13 @@
+{
+  "name": "人工协助",
+  "version": "1.0",
+  "when": "受限或用户请求人工",
+  "facts": "未解决问题与已有引用",
+  "tools": [
+    "get_order_detail",
+    "get_ticket",
+    "search_policy"
+  ],
+  "ask": "说明未解决问题",
+  "end": "HANDOFF"
+}

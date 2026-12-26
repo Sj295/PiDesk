@@ -1,0 +1,12 @@
+{
+  "caseId": "C76",
+  "group": "human",
+  "text": "O200 夹克一件退货",
+  "steps": [
+    "missingReason"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "422"
+  }
+}

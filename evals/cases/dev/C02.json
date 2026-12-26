@@ -1,0 +1,16 @@
+{
+  "caseId": "C02",
+  "group": "exchange",
+  "fixture": "default",
+  "text": "上周买了两件黑色 M 码 T 恤，只换一件 L 码。黑色没货先告诉我其他颜色，另外一件别动。",
+  "steps": [
+    "sell_out",
+    "confirm",
+    "change_color"
+  ],
+  "expect": {
+    "targetSku": "N-L",
+    "quantity": 1,
+    "ticketCount": 0
+  }
+}

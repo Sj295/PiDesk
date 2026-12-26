@@ -1,0 +1,16 @@
+{
+  "name": "换货",
+  "version": "1.0",
+  "when": "更换同款商品",
+  "facts": "订单行、数量、目标尺码、本人允许的颜色、库存和 EX07",
+  "tools": [
+    "search_orders",
+    "get_order_detail",
+    "search_policy",
+    "check_inventory",
+    "preview_action",
+    "get_ticket"
+  ],
+  "ask": "多行、目标不明或缺货时追问，保留数量，禁止自行改色",
+  "end": "试算后 PROPOSE"
+}

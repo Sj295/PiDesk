@@ -1,0 +1,12 @@
+{
+  "caseId": "C86",
+  "group": "fault",
+  "text": "O100 换一件 L 码",
+  "steps": [
+    "badInspect"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "ATTENTION"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "C32",
+  "group": "policy",
+  "text": "只看 O100 的实付单价",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "129.00"
+  }
+}

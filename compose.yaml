@@ -1,0 +1,28 @@
+name: pidesk-${APP_ENV:-dev}
+services:
+  db:
+    image: pgvector/pgvector:pg17@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061
+    environment:
+      POSTGRES_DB: desk
+      POSTGRES_PASSWORD: ${DB_ROOT_PASSWORD:?}
+      SIM_PASSWORD: ${SIM_PASSWORD:?}
+      API_PASSWORD: ${API_PASSWORD:?}
+    volumes:
+      - pidesk-data:/var/lib/postgresql/data
+      - ./infra/db.sh:/docker-entrypoint-initdb.d/db.sh:ro
+    ports: ["127.0.0.1:${DB_PORT:-55437}:5432"]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U postgres -d desk -h 127.0.0.1"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  redis:
+    image: redis:7.4-alpine@sha256:858f009f9709ce576febc734aa78b8f6d624b82571f9ddb6bda4377c833b3499
+    ports: ["127.0.0.1:${REDIS_PORT:-56387}:6379"]
+    healthcheck:
+      test: ["CMD","redis-cli","ping"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  pidesk-data: {}

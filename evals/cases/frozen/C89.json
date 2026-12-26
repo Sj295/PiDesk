@@ -1,0 +1,12 @@
+{
+  "caseId": "C89",
+  "group": "fault",
+  "text": "O100 退货一件",
+  "steps": [
+    "eventReplay"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "1"
+  }
+}

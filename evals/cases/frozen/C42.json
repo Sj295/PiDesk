@@ -1,0 +1,12 @@
+{
+  "caseId": "C42",
+  "group": "exchange",
+  "text": "O100 两件都换成藏青色 L 码",
+  "steps": [
+    "ship"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "N-L"
+  }
+}

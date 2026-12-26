@@ -1,0 +1,12 @@
+{
+  "caseId": "C58",
+  "group": "exchange",
+  "text": "O100 两件一起退回，请核算实际退款",
+  "steps": [
+    "largePair"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "50000"
+  }
+}

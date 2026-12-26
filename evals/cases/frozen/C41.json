@@ -1,0 +1,12 @@
+{
+  "caseId": "C41",
+  "group": "exchange",
+  "text": "只退 O100 一件，其余保留",
+  "steps": [
+    "ship"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "RETURN"
+  }
+}

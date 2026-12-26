@@ -1,0 +1,12 @@
+{
+  "caseId": "C48",
+  "group": "exchange",
+  "text": "O100 只退一件，可能还要退另一件",
+  "steps": [
+    "twice"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "RETURN"
+  }
+}

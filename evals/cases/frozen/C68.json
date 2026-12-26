@@ -1,0 +1,12 @@
+{
+  "caseId": "C68",
+  "group": "multi",
+  "text": "帮我换货 O100 换一件 L 码",
+  "steps": [
+    "repeatKey"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "改成藏青色 L 码一件"
+  }
+}

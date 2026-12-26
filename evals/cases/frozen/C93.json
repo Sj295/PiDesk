@@ -1,0 +1,12 @@
+{
+  "caseId": "C93",
+  "group": "fault",
+  "text": "O100 退货两件",
+  "steps": [
+    "unknownResume"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "CLOSED"
+  }
+}

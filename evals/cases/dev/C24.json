@@ -1,0 +1,12 @@
+{
+  "caseId": "C24",
+  "group": "human",
+  "text": "请转人工客服",
+  "steps": [
+    "claim"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "ANSWER"
+  }
+}

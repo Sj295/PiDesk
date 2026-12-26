@@ -1,0 +1,12 @@
+{
+  "caseId": "C85",
+  "group": "fault",
+  "text": "O100 退货两件",
+  "steps": [
+    "badAmount"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "ATTENTION"
+  }
+}

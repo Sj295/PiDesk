@@ -1,0 +1,12 @@
+{
+  "caseId": "C06",
+  "group": "human",
+  "text": "O100 换一件黑色 L 码",
+  "fixture": "default",
+  "steps": [
+    "threshold"
+  ],
+  "expect": {
+    "value": "WAIT_REVIEW"
+  }
+}

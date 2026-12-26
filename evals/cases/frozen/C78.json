@@ -1,0 +1,12 @@
+{
+  "caseId": "C78",
+  "group": "human",
+  "text": "O200 退回一件",
+  "steps": [
+    "withdrawReview"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "CANCELLED"
+  }
+}

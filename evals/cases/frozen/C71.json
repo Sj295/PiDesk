@@ -1,0 +1,12 @@
+{
+  "caseId": "C71",
+  "group": "human",
+  "text": "O200 夹克换成 L 码",
+  "steps": [
+    "reviewApprove"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "J-L"
+  }
+}

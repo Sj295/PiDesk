@@ -1,0 +1,12 @@
+{
+  "caseId": "C61",
+  "group": "multi",
+  "text": "黑色短袖换一件",
+  "steps": [
+    "clarify"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "L 码"
+  }
+}

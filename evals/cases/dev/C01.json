@@ -1,0 +1,12 @@
+{
+  "caseId": "C01",
+  "group": "multi",
+  "text": "我买了件黑色 T 恤，要换 L 码一件",
+  "fixture": "default",
+  "steps": [
+    "similar"
+  ],
+  "expect": {
+    "value": "WAIT_INPUT"
+  }
+}

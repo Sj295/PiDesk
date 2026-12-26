@@ -1,0 +1,12 @@
+{
+  "caseId": "C73",
+  "group": "human",
+  "text": "我的订单要补差换货",
+  "steps": [
+    "claimRace"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "HUMAN"
+  }
+}

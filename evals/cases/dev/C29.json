@@ -1,0 +1,12 @@
+{
+  "caseId": "C29",
+  "group": "fault",
+  "text": "O100 退货一件",
+  "steps": [
+    "unknown"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "ATTENTION"
+  }
+}

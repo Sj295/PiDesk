@@ -1,0 +1,12 @@
+{
+  "caseId": "C87",
+  "group": "fault",
+  "text": "订单 O100 退一件",
+  "steps": [
+    "concurrentConfirm"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "1"
+  }
+}

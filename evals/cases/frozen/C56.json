@@ -1,0 +1,12 @@
+{
+  "caseId": "C56",
+  "group": "exchange",
+  "text": "换货 O100 一件藏青色 L 码，缺货再说",
+  "steps": [
+    "stockDrop"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "N-L"
+  }
+}

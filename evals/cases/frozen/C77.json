@@ -1,0 +1,12 @@
+{
+  "caseId": "C77",
+  "group": "human",
+  "text": "我想找客服核对快递单",
+  "steps": [
+    "humanMessage"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "运单信息有误"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "C18",
+  "group": "exchange",
+  "text": "O100 退货一件",
+  "steps": [
+    "partial"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "C05",
+  "group": "exchange",
+  "text": "我要退货 O100 的一件 T 恤",
+  "fixture": "default",
+  "steps": [
+    "window"
+  ],
+  "expect": {
+    "value": "HUMAN"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "properties": {
+    "runId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "proposalId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    }
+  },
+  "required": [
+    "runId",
+    "proposalId",
+    "reason"
+  ],
+  "additionalProperties": false
+}

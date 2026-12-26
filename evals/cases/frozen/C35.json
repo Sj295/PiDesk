@@ -1,0 +1,12 @@
+{
+  "caseId": "C35",
+  "group": "policy",
+  "text": "T 恤还有多少件可以申请售后 O100",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "剩余 2 件"
+  }
+}

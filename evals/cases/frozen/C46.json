@@ -1,0 +1,12 @@
+{
+  "caseId": "C46",
+  "group": "exchange",
+  "text": "把 O100 黑色中码换成同款大码 L 码一件",
+  "steps": [
+    "abortTicket"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "B-L"
+  }
+}

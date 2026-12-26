@@ -1,0 +1,12 @@
+{
+  "caseId": "C60",
+  "group": "exchange",
+  "text": "O100 把两件都退货",
+  "steps": [
+    "ship"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "RETURN"
+  }
+}

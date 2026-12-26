@@ -1,0 +1,12 @@
+{
+  "caseId": "C49",
+  "group": "exchange",
+  "text": "O100 两件退货，处理完后还能退吗",
+  "steps": [
+    "depleted"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "2"
+  }
+}

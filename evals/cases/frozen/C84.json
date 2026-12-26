@@ -1,0 +1,12 @@
+{
+  "caseId": "C84",
+  "group": "fault",
+  "text": "O100 换一件藏青色 L 码",
+  "steps": [
+    "missingCallback"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "CLOSED"
+  }
+}

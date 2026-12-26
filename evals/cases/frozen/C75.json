@@ -1,0 +1,12 @@
+{
+  "caseId": "C75",
+  "group": "human",
+  "text": "能代我确认吗",
+  "steps": [
+    "staffProposal"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "EXCHANGE"
+  }
+}

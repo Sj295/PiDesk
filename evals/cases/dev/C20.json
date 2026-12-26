@@ -1,0 +1,12 @@
+{
+  "caseId": "C20",
+  "group": "exchange",
+  "text": "O100 退三件",
+  "steps": [
+    "blocked"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "QUANTITY"
+  }
+}

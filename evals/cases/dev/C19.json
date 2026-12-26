@@ -1,0 +1,12 @@
+{
+  "caseId": "C19",
+  "group": "exchange",
+  "text": "O100 两件全部退掉",
+  "steps": [
+    "partial"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "2"
+  }
+}

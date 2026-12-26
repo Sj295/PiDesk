@@ -1,0 +1,12 @@
+{
+  "caseId": "C17",
+  "group": "policy",
+  "text": "人工复核门槛",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "RV01"
+  }
+}

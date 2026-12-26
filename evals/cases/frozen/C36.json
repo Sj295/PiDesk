@@ -1,0 +1,12 @@
+{
+  "caseId": "C36",
+  "group": "policy",
+  "text": "验收以后按什么金额退款，政策怎么写",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "原路退款"
+  }
+}

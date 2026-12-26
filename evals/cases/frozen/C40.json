@@ -1,0 +1,12 @@
+{
+  "caseId": "C40",
+  "group": "policy",
+  "text": "退款的审核标准包括什么",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "500 元"
+  }
+}

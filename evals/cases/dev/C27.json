@@ -1,0 +1,12 @@
+{
+  "caseId": "C27",
+  "group": "fault",
+  "text": "O100 退一件",
+  "steps": [
+    "expired"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "1800"
+  }
+}

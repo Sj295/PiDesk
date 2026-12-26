@@ -1,0 +1,12 @@
+{
+  "caseId": "C91",
+  "group": "fault",
+  "text": "O100 退货一件",
+  "steps": [
+    "policyChange"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "REPLAN"
+  }
+}

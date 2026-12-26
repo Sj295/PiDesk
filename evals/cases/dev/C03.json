@@ -1,0 +1,21 @@
+{
+  "caseId": "C03",
+  "group": "fault",
+  "fixture": "O100_A2_ready",
+  "text": "只把 O100 换一件 L 码，先问我颜色",
+  "steps": [
+    "confirm_A2",
+    "lose_response",
+    "retry_same_key_20"
+  ],
+  "expect": {
+    "ticketCount": 1,
+    "distinctTicketIds": 1,
+    "heldDelta": {
+      "N-L": 1
+    },
+    "lineActiveDelta": {
+      "L1": 1
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "查单与政策",
+  "version": "1.0",
+  "when": "查询订单、政策或进度",
+  "facts": "确切订单、有效条款或工单",
+  "tools": [
+    "search_orders",
+    "get_order_detail",
+    "get_ticket",
+    "search_policy",
+    "check_inventory"
+  ],
+  "ask": "查询进度缺少单号时追问",
+  "end": "引用来源 ANSWER"
+}

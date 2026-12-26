@@ -1,0 +1,12 @@
+{
+  "caseId": "C83",
+  "group": "fault",
+  "text": "退回 O100 一件",
+  "steps": [
+    "callbackRepeat"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "CLOSED"
+  }
+}

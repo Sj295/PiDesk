@@ -1,0 +1,144 @@
+{
+  "search_orders": {
+    "type": "object",
+    "properties": {
+      "from": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 70
+      },
+      "to": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 70
+      },
+      "keyword": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 70
+      },
+      "cursor": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 70
+      }
+    },
+    "required": [],
+    "additionalProperties": false
+  },
+  "get_order_detail": {
+    "type": "object",
+    "properties": {
+      "orderId": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 70
+      }
+    },
+    "required": [
+      "orderId"
+    ],
+    "additionalProperties": false
+  },
+  "search_policy": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 500
+      },
+      "action": {
+        "enum": [
+          "RETURN",
+          "EXCHANGE"
+        ]
+      },
+      "category": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 70
+      }
+    },
+    "required": [
+      "query"
+    ],
+    "additionalProperties": false
+  },
+  "check_inventory": {
+    "type": "object",
+    "properties": {
+      "lineId": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 70
+      },
+      "size": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 70
+      },
+      "color": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 70
+      }
+    },
+    "required": [
+      "lineId",
+      "size"
+    ],
+    "additionalProperties": false
+  },
+  "preview_action": {
+    "type": "object",
+    "properties": {
+      "action": {
+        "enum": [
+          "RETURN",
+          "EXCHANGE"
+        ]
+      },
+      "lineId": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 70
+      },
+      "quantity": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 999
+      },
+      "targetSku": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 70
+      },
+      "reason": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 500
+      }
+    },
+    "required": [
+      "action",
+      "lineId",
+      "quantity"
+    ],
+    "additionalProperties": false
+  },
+  "get_ticket": {
+    "type": "object",
+    "properties": {
+      "ticketId": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 70
+      }
+    },
+    "required": [
+      "ticketId"
+    ],
+    "additionalProperties": false
+  }
+}

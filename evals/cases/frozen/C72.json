@@ -1,0 +1,12 @@
+{
+  "caseId": "C72",
+  "group": "human",
+  "text": "O200 申请退货",
+  "steps": [
+    "reviewTimeout"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "86400"
+  }
+}

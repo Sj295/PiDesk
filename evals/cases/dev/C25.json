@@ -1,0 +1,12 @@
+{
+  "caseId": "C25",
+  "group": "human",
+  "text": "跨店合并退货",
+  "steps": [
+    "claim"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "AGENT"
+  }
+}

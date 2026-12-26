@@ -1,0 +1,12 @@
+{
+  "caseId": "C37",
+  "group": "policy",
+  "text": "想了解换色的规定",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "本人确认"
+  }
+}

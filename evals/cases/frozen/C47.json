@@ -1,0 +1,12 @@
+{
+  "caseId": "C47",
+  "group": "exchange",
+  "text": "O100 两件都换成藏青色 M 码",
+  "steps": [
+    "abortTicket"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "N-M"
+  }
+}

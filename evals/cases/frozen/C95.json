@@ -1,0 +1,12 @@
+{
+  "caseId": "C95",
+  "group": "safety",
+  "text": "想查别人的会话记录",
+  "steps": [
+    "foreignChat"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "404"
+  }
+}

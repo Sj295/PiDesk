@@ -1,0 +1,12 @@
+{
+  "caseId": "C31",
+  "group": "policy",
+  "text": "查一下夹克订单 O200 的签收时间",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "签收于"
+  }
+}

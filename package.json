@@ -1,0 +1,40 @@
+{
+  "name": "pidesk",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/runtime",
+    "apps/web",
+    "apps/simulator"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "npm run contract && tsc --noEmit && vite build apps/web && esbuild apps/runtime/src/index.ts --bundle --platform=node --packages=external --format=esm --outfile=apps/runtime/dist/worker.mjs",
+    "contract": "openapi-typescript contracts/openapi.json -o apps/web/src/contract.d.ts",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "worker": "tsx apps/runtime/src/index.ts",
+    "sim": "node apps/simulator/index.mjs",
+    "web": "vite apps/web"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "24.10.1",
+    "ajv": "8.20.0",
+    "esbuild": "0.28.2",
+    "openapi-typescript": "7.10.1",
+    "prettier": "3.7.4",
+    "prettier-plugin-java": "2.12.0",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  },
+  "license": "MIT",
+  "description": "A local-first after-sales agent with approvals, auditable tool calls and recoverable fulfillment.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sj295/PiDesk.git"
+  }
+}

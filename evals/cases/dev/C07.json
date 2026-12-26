@@ -1,0 +1,12 @@
+{
+  "caseId": "C07",
+  "group": "multi",
+  "text": "O100 两件都退货",
+  "fixture": "default",
+  "steps": [
+    "revision"
+  ],
+  "expect": {
+    "value": "WAIT_CONFIRM"
+  }
+}

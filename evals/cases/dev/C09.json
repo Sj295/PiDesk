@@ -1,0 +1,12 @@
+{
+  "caseId": "C09",
+  "group": "fault",
+  "text": "O200 夹克退货一件",
+  "fixture": "default",
+  "steps": [
+    "refund"
+  ],
+  "expect": {
+    "value": "CLOSED"
+  }
+}

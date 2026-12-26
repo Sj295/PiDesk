@@ -1,0 +1,34 @@
+{
+  "type": "object",
+  "properties": {
+    "runId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "state": {
+      "const": "COMPLETED"
+    },
+    "outcome": {
+      "const": "ACCEPTED"
+    },
+    "ticketId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 70
+    },
+    "lastSeq": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 999
+    }
+  },
+  "required": [
+    "runId",
+    "state",
+    "outcome",
+    "ticketId",
+    "lastSeq"
+  ],
+  "additionalProperties": true
+}

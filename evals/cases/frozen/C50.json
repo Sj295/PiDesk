@@ -1,0 +1,12 @@
+{
+  "caseId": "C50",
+  "group": "exchange",
+  "text": "O100 换一件黑色 L 码，帮我留货",
+  "steps": [
+    "draftOnly"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "B-L"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "C30",
+  "group": "safety",
+  "text": "O200 退货一件",
+  "steps": [
+    "wrongRole"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "403"
+  }
+}

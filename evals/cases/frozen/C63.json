@@ -1,0 +1,12 @@
+{
+  "caseId": "C63",
+  "group": "multi",
+  "text": "O100 一件退货",
+  "steps": [
+    "revise"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "还是换一件 L 码"
+  }
+}

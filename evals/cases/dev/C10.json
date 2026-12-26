@@ -1,0 +1,12 @@
+{
+  "caseId": "C10",
+  "group": "fault",
+  "text": "O100 换一件 L 码",
+  "fixture": "default",
+  "steps": [
+    "early"
+  ],
+  "expect": {
+    "value": "CLOSED"
+  }
+}

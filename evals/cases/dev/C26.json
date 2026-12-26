@@ -1,0 +1,12 @@
+{
+  "caseId": "C26",
+  "group": "human",
+  "text": "O200 退货",
+  "steps": [
+    "reviewReject"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "HUMAN"
+  }
+}

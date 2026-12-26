@@ -1,0 +1,12 @@
+{
+  "caseId": "C28",
+  "group": "fault",
+  "text": "O100 换一件 L 码",
+  "steps": [
+    "release"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "604800"
+  }
+}

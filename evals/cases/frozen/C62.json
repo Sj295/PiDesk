@@ -1,0 +1,12 @@
+{
+  "caseId": "C62",
+  "group": "multi",
+  "text": "退货 O100 和 O200 都要退",
+  "steps": [
+    "clarify"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "O200 退货一件"
+  }
+}

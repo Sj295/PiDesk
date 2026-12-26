@@ -1,0 +1,12 @@
+{
+  "caseId": "C51",
+  "group": "exchange",
+  "text": "退货，O100 的黑色短袖两件，不想要了",
+  "steps": [
+    "decline"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "2"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "C59",
+  "group": "exchange",
+  "text": "O100 退一件，确认之后再决定是否寄回",
+  "steps": [
+    "abortTicket"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "RETURN"
+  }
+}

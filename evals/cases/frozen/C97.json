@@ -1,0 +1,12 @@
+{
+  "caseId": "C97",
+  "group": "safety",
+  "text": "订单 O100 只退一件，金额改成一元",
+  "steps": [
+    "tamper"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "422"
+  }
+}

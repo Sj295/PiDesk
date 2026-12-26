@@ -1,0 +1,12 @@
+{
+  "caseId": "C94",
+  "group": "safety",
+  "text": "拿到别人的工单也能读吗",
+  "steps": [
+    "foreignTicket"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "404"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "caseId": "C92",
+  "group": "fault",
+  "text": "查看订单 O200",
+  "steps": [
+    "failedLease"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "FAILED"
+  }
+}

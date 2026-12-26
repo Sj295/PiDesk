@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.d.ts linguist-generated=true
+package-lock.json linguist-generated=true
+evals/cases/**/*.json linguist-detectable=false
+evals/samples/*.json linguist-detectable=false

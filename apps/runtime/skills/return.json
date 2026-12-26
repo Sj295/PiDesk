@@ -1,0 +1,15 @@
+{
+  "name": "退货",
+  "version": "1.0",
+  "when": "申请退货退款",
+  "facts": "明细、数量和 RE07",
+  "tools": [
+    "search_orders",
+    "get_order_detail",
+    "search_policy",
+    "preview_action",
+    "get_ticket"
+  ],
+  "ask": "多件未指明数量时追问",
+  "end": "试算后 PROPOSE"
+}

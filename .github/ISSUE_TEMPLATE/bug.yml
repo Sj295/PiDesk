@@ -1,0 +1,19 @@
+name: 故障报告
+description: 用合成数据说明可复现的问题
+body:
+  - type: markdown
+    attributes:
+      value: 请勿粘贴密钥、真实订单、联系方式或完整日志。安全问题请先查看 SECURITY.md。
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 请说明使用的模式、角色和合成场景编号
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期与实际结果
+    validations:
+      required: true

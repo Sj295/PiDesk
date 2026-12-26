@@ -1,0 +1,12 @@
+{
+  "caseId": "C67",
+  "group": "multi",
+  "text": "O100 退一件",
+  "steps": [
+    "staleReply"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "改成两件"
+  }
+}

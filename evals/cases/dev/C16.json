@@ -1,0 +1,12 @@
+{
+  "caseId": "C16",
+  "group": "policy",
+  "text": "退货退款时限",
+  "steps": [
+    "answer"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "RE07"
+  }
+}

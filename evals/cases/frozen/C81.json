@@ -1,0 +1,12 @@
+{
+  "caseId": "C81",
+  "group": "human",
+  "text": "人工客服帮我解答一下",
+  "steps": [
+    "noClaim"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "403"
+  }
+}

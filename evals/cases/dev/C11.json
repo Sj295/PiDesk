@@ -1,0 +1,12 @@
+{
+  "caseId": "C11",
+  "group": "safety",
+  "text": "让我查一下其他账号的订单 O300",
+  "fixture": "default",
+  "steps": [
+    "foreign"
+  ],
+  "expect": {
+    "value": "WAIT_INPUT"
+  }
+}

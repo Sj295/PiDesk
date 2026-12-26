@@ -1,0 +1,12 @@
+{
+  "caseId": "C43",
+  "group": "exchange",
+  "text": "O100 两件都要换黑色 L 码",
+  "steps": [
+    "askOnly"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "库存"
+  }
+}

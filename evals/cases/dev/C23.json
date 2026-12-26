@@ -1,0 +1,12 @@
+{
+  "caseId": "C23",
+  "group": "multi",
+  "text": "O100 换一件 L 码",
+  "steps": [
+    "cancel"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "CANCELLED"
+  }
+}

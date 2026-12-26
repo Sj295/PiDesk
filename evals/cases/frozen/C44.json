@@ -1,0 +1,12 @@
+{
+  "caseId": "C44",
+  "group": "exchange",
+  "text": "我想把 O100 换一件 XL 码",
+  "steps": [
+    "askOnly"
+  ],
+  "fixture": "default",
+  "expect": {
+    "value": "库存"
+  }
+}

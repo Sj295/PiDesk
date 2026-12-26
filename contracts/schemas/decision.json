@@ -1,0 +1,156 @@
+{
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "PROPOSE"
+        },
+        "action": {
+          "enum": [
+            "RETURN",
+            "EXCHANGE"
+          ]
+        },
+        "lineId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 999
+        },
+        "targetSku": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        },
+        "previewRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "minItems": 1,
+          "maxItems": 12
+        }
+      },
+      "required": [
+        "kind",
+        "action",
+        "lineId",
+        "quantity",
+        "previewRef",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "ANSWER"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "minItems": 1,
+          "maxItems": 12
+        }
+      },
+      "required": [
+        "kind",
+        "text",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "ASK"
+        },
+        "missing": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          },
+          "minItems": 1,
+          "maxItems": 12
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          }
+        }
+      },
+      "required": [
+        "kind",
+        "missing",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "HANDOFF"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 70
+        },
+        "pending": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 70
+          }
+        }
+      },
+      "required": [
+        "kind",
+        "reason",
+        "pending",
+        "evidence"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

@@ -3,7 +3,7 @@ description: 用合成数据说明可复现的问题
 body:
   - type: markdown
     attributes:
-      value: 请勿粘贴密钥、真实订单、联系方式或完整日志。安全问题请先查看 SECURITY.md。
+      value: 请勿粘贴密钥、真实订单、联系方式或完整日志。安全问题请先查看 [安全说明](https://github.com/Sj295/PiDesk/security/policy)。
   - type: textarea
     id: steps
     attributes:

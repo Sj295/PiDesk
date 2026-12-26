@@ -42,8 +42,7 @@ credentials*
 *.pdf
 *.safetensors
 *.gguf
-evals/reports/*
-!evals/reports/.gitkeep
+/evals/reports/
 apps/web/public/*.png
 
 # Only reviewed documentation and screenshots belong in source control.

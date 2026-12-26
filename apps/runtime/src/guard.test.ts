@@ -168,6 +168,12 @@ describe("并发预算", () => {
         r,
       ),
     ).toBeCloseTo(5.02));
+  test("缓存写入按输入计费，读取使用独立单价", () => {
+    const usage = { input: 0, cacheRead: 0, cacheWrite: 1_000_000, output: 0 };
+    const prices = { input: 2, output: 8, cache: 0.04 };
+    expect(charge(usage, prices)).toBe(2);
+    expect(charge({ ...usage, cacheRead: 1_000_000 }, prices)).toBeCloseTo(2.04);
+  });
   test("在途调用先占额度，丢失结果不能释放，重启后沿用账本", () => {
     const path = join(mkdtempSync(join(tmpdir(), "pidesk-budget-")), "ledger");
     const m = new Meter(0.05, path, r);

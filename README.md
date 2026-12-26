@@ -10,7 +10,7 @@
     <img alt="Node.js 24" src="https://img.shields.io/badge/Node.js-24-37764E?style=flat-square">
     <a href="docs/evaluation.md"><img alt="100 个中文场景" src="https://img.shields.io/badge/scenarios-100-584A90?style=flat-square"></a>
   </p>
-  <p><a href="#快速开始">快速开始</a> · <a href="#体验两笔售后">功能演示</a> · <a href="docs/architecture.md">系统设计</a> · <a href="docs/evaluation.md">评测报告</a> · <a href="CONTRIBUTING.md">参与贡献</a></p>
+  <p><a href="#快速开始">快速开始</a> · <a href="#体验两笔售后">功能演示</a> · <a href="docs/architecture.md">系统设计</a> · <a href="docs/evaluation.md">评测报告</a> · <a href=".github/CONTRIBUTING.md">参与贡献</a></p>
 </div>
 
 > “两件黑色 M 码 T 恤，只换一件 L 码。黑色没货先告诉我其他颜色，另外一件别动。”
@@ -32,7 +32,7 @@ MODEL_MODE=fixture make up
 
 打开 **[本机工作台](http://127.0.0.1:5177)**。首次进入自动选择合成账号 U7，左下角可以切换角色。固定模型桩无需 API Key，适合走通示例、调试状态机或复现异常。停止时执行 `make down`，数据卷保留。
 
-> 所有订单、仓储、物流和支付均为模拟数据。账号切换器仅用于本地演示，请勿部署到公网或输入真实客户信息。使用云模型前请阅读 [数据边界](SECURITY.md)。
+> 所有订单、仓储、物流和支付均为模拟数据。账号切换器仅用于本地演示，请勿部署到公网或输入真实客户信息。使用云模型前请阅读 [数据边界](.github/SECURITY.md)。
 
 ## 体验两笔售后
 
@@ -94,7 +94,7 @@ flowchart LR
 
 固定模型桩、本机 Ollama 和百炼 DeepSeek 共用权限校验与业务服务。Ollama 通过宿主机评测入口使用。若启动终端已有 `DASHSCOPE_API_KEY`，未显式指定模式的开发环境会选择云模型。离线体验请始终指定 `MODEL_MODE=fixture`。
 
-[配置和运行手册](docs/operations.md)　[OpenAPI](contracts/openapi.json)　[工具契约](contracts/schemas/tools.json)　[贡献指南](CONTRIBUTING.md)　[安全说明](SECURITY.md)
+[配置和运行手册](docs/operations.md)　[OpenAPI](contracts/openapi.json)　[工具契约](contracts/schemas/tools.json)　[贡献指南](.github/CONTRIBUTING.md)　[安全说明](.github/SECURITY.md)
 
 ## 许可
 
